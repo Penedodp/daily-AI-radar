@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-16T03:46:23.787610+00:00",
+  "captured_at": "2026-12-16T18:58:04.779041+00:00",
   "entries": [
     {
       "model": "GPT-6.3 Astra (Max)",
@@ -9,7 +9,7 @@
         "3"
       ],
       "text_key": "gptastramax",
-      "raw": 1951.279963333168,
+      "raw": 1948.9930092413672,
       "raw_unit": "Elo",
       "n_cases": null
     },
@@ -21,7 +21,7 @@
         "5"
       ],
       "text_key": "claudeopusmax",
-      "raw": 1817.6679250130092,
+      "raw": 1817.5561685956013,
       "raw_unit": "Elo",
       "n_cases": null
     },
@@ -33,7 +33,7 @@
         "2"
       ],
       "text_key": "claudefablexhigh",
-      "raw": 1816.7024224471493,
+      "raw": 1816.6788961463783,
       "raw_unit": "Elo",
       "n_cases": null
     },
@@ -45,7 +45,7 @@
         "2"
       ],
       "text_key": "gptastramax",
-      "raw": 1773.9986993061798,
+      "raw": 1776.3140426800921,
       "raw_unit": "Elo",
       "n_cases": null
     },
@@ -57,7 +57,7 @@
         "5"
       ],
       "text_key": "claudesonnetxhigh",
-      "raw": 1770.9894930053324,
+      "raw": 1770.942693507868,
       "raw_unit": "Elo",
       "n_cases": null
     },
@@ -68,7 +68,7 @@
         "6"
       ],
       "text_key": "gptastramax",
-      "raw": 1765.230652399312,
+      "raw": 1765.6767550768045,
       "raw_unit": "Elo",
       "n_cases": null
     },
@@ -79,7 +79,7 @@
         "4"
       ],
       "text_key": "geminicarbonhigh",
-      "raw": 1759.154927529791,
+      "raw": 1758.3599595018327,
       "raw_unit": "Elo",
       "n_cases": null
     },
@@ -90,7 +90,7 @@
         "4"
       ],
       "text_key": "geminineonxhigh",
-      "raw": 1757.013577256472,
+      "raw": 1758.3505307175342,
       "raw_unit": "Elo",
       "n_cases": null
     },
@@ -102,219 +102,234 @@
         "2"
       ],
       "text_key": "gptsolmax",
-      "raw": 1753.9094156521865,
+      "raw": 1755.1152960648121,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "GPT-6.1 Sol (Max)",
-      "score": 9.988699002599358,
+      "score": 9.998920938979314,
       "numeric": [
         "6",
         "1"
       ],
       "text_key": "gptsolmax",
-      "raw": 1749.0959202079487,
+      "raw": 1749.913675118345,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Claude Fable 5.1 (Max)",
-      "score": 9.909630790415644,
+      "score": 9.912545062390466,
       "numeric": [
         "5",
         "1"
       ],
       "text_key": "claudefablemax",
-      "raw": 1742.7704632332516,
+      "raw": 1743.0036049912374,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Qwen4-Max (xHigh)",
-      "score": 9.885561992433754,
+      "score": 9.864733897899402,
       "numeric": [
         "4"
       ],
       "text_key": "qwenmaxxhigh",
-      "raw": 1740.8449593947003,
-      "raw_unit": "Elo",
-      "n_cases": null
-    },
-    {
-      "model": "MiniMax-M4",
-      "score": 9.785301376681675,
-      "numeric": [
-        "4"
-      ],
-      "text_key": "minimaxm",
-      "raw": 1732.824110134534,
+      "raw": 1739.1787118319521,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "MAI-Code-2.1",
-      "score": 9.706185888214398,
+      "score": 9.842971527190267,
       "numeric": [
         "2",
         "1"
       ],
       "text_key": "maicode",
-      "raw": 1726.4948710571518,
+      "raw": 1737.4377221752213,
+      "raw_unit": "Elo",
+      "n_cases": null
+    },
+    {
+      "model": "MiniMax-M4",
+      "score": 9.770061797987008,
+      "numeric": [
+        "4"
+      ],
+      "text_key": "minimaxm",
+      "raw": 1731.6049438389607,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Muse Wonder Full (Max)",
-      "score": 9.652370376825028,
+      "score": 9.64684332603843,
       "numeric": [],
       "text_key": "musewonderfullmax",
-      "raw": 1722.1896301460022,
+      "raw": 1721.7474660830744,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Claude Sonnet 5.5 (High)",
-      "score": 9.51297206245278,
+      "score": 9.511649624742283,
       "numeric": [
         "5",
         "5"
       ],
       "text_key": "claudesonnethigh",
-      "raw": 1711.0377649962224,
+      "raw": 1710.9319699793825,
+      "raw_unit": "Elo",
+      "n_cases": null
+    },
+    {
+      "model": "DeepSeek-V4.1-Flash-20261214 (Max)",
+      "score": 9.495240994755454,
+      "numeric": [
+        "4",
+        "1",
+        "2026",
+        "12",
+        "14"
+      ],
+      "text_key": "deepseekvflashmax",
+      "raw": 1709.6192795804363,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Gemini 4 Hydrogen (xHigh)",
-      "score": 9.39374840617034,
+      "score": 9.38171848654738,
       "numeric": [
         "4"
       ],
       "text_key": "geminihydrogenxhigh",
-      "raw": 1701.4998724936272,
-      "raw_unit": "Elo",
-      "n_cases": null
-    },
-    {
-      "model": "GLM-5.4 (Max)",
-      "score": 9.283289911735327,
-      "numeric": [
-        "5",
-        "4"
-      ],
-      "text_key": "glmmax",
-      "raw": 1692.6631929388261,
+      "raw": 1700.5374789237903,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "GPT-6.1 Terra (Max)",
-      "score": 9.278844930081656,
+      "score": 9.280316680103834,
       "numeric": [
         "6",
         "1"
       ],
       "text_key": "gptterramax",
-      "raw": 1692.3075944065324,
+      "raw": 1692.4253344083068,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Claude Opus 5 (Max)",
-      "score": 9.276229128445104,
+      "score": 9.274804905964368,
       "numeric": [
         "5"
       ],
       "text_key": "claudeopusmax",
-      "raw": 1692.0983302756083,
+      "raw": 1691.9843924771494,
+      "raw_unit": "Elo",
+      "n_cases": null
+    },
+    {
+      "model": "GLM-5.4 (Max)",
+      "score": 9.258262657843028,
+      "numeric": [
+        "5",
+        "4"
+      ],
+      "text_key": "glmmax",
+      "raw": 1690.6610126274422,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Gemini 4 Argon (High)",
-      "score": 9.187027655351617,
+      "score": 9.16962256534185,
       "numeric": [
         "4"
       ],
       "text_key": "geminiargonhigh",
-      "raw": 1684.9622124281293,
+      "raw": 1683.569805227348,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Kimi K3.1 Pro (Max)",
-      "score": 9.15416581607371,
+      "score": 9.166120488103978,
       "numeric": [
         "3",
         "1"
       ],
       "text_key": "kimikpromax",
-      "raw": 1682.333265285897,
+      "raw": 1683.2896390483181,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "GPT-6 Sol (Max)",
-      "score": 9.041748775054401,
+      "score": 9.041708873569164,
       "numeric": [
         "6"
       ],
       "text_key": "gptsolmax",
-      "raw": 1673.339902004352,
+      "raw": 1673.336709885533,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Qwen3.8-Max",
-      "score": 9.013703619184541,
+      "score": 9.011283326747522,
       "numeric": [
         "3",
         "8"
       ],
       "text_key": "qwenmax",
-      "raw": 1671.0962895347634,
+      "raw": 1670.9026661398018,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Qwen3.8-Max (0902)",
-      "score": 8.978909067789937,
+      "score": 8.97541827216928,
       "numeric": [
         "3",
         "8",
         "0902"
       ],
       "text_key": "qwenmax",
-      "raw": 1668.312725423195,
+      "raw": 1668.0334617735425,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Kimi K3 (Max)",
-      "score": 8.87253235568742,
+      "score": 8.876727096556184,
       "numeric": [
         "3"
       ],
       "text_key": "kimikmax",
-      "raw": 1659.8025884549936,
+      "raw": 1660.1381677244947,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Claude Opus 5 (High)",
-      "score": 8.833520870503671,
+      "score": 8.831361532614547,
       "numeric": [
         "5"
       ],
       "text_key": "claudeopushigh",
-      "raw": 1656.6816696402936,
+      "raw": 1656.5089226091638,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "DeepSeek-V4.1-Flash-20261017 (Max)",
-      "score": 8.82344972442413,
+      "score": 8.827935544067728,
       "numeric": [
         "4",
         "1",
@@ -323,314 +338,302 @@
         "17"
       ],
       "text_key": "deepseekvflashmax",
-      "raw": 1655.8759779539305,
+      "raw": 1656.2348435254182,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Hy4",
-      "score": 8.791178960086528,
+      "score": 8.771505288582379,
       "numeric": [
         "4"
       ],
       "text_key": "hy",
-      "raw": 1653.2943168069223,
+      "raw": 1651.7204230865902,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Muse Spark 1.3 (Max)",
-      "score": 8.770400135662106,
+      "score": 8.768436155074337,
       "numeric": [
         "1",
         "3"
       ],
       "text_key": "musesparkmax",
-      "raw": 1651.6320108529685,
+      "raw": 1651.474892405947,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Muse Ember 1.1 (Max)",
-      "score": 8.702243853439091,
+      "score": 8.690754990661663,
       "numeric": [
         "1",
         "1"
       ],
       "text_key": "museembermax",
-      "raw": 1646.1795082751273,
+      "raw": 1645.260399252933,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Muse Wonder (Max)",
-      "score": 8.6503603198815,
+      "score": 8.651948362476556,
       "numeric": [],
       "text_key": "musewondermax",
-      "raw": 1642.02882559052,
+      "raw": 1642.1558689981246,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Grok 4.7 (xHigh)",
-      "score": 8.626796224888235,
+      "score": 8.63439741454819,
       "numeric": [
         "4",
         "7"
       ],
       "text_key": "grokxhigh",
-      "raw": 1640.1436979910588,
+      "raw": 1640.7517931638552,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Inkling 2 Small",
-      "score": 8.610190872115666,
+      "score": 8.61415562814194,
       "numeric": [
         "2"
       ],
       "text_key": "inklingsmall",
-      "raw": 1638.8152697692533,
+      "raw": 1639.1324502513553,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "MiMo-V2.6-Flash",
-      "score": 8.571792671943872,
+      "score": 8.56427562223724,
       "numeric": [
         "2",
         "6"
       ],
       "text_key": "mimovflash",
-      "raw": 1635.7434137555097,
+      "raw": 1635.1420497789793,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Hy4 preview",
-      "score": 8.518965648715216,
+      "score": 8.519146778537648,
       "numeric": [
         "4"
       ],
       "text_key": "hypreview",
-      "raw": 1631.5172518972172,
-      "raw_unit": "Elo",
-      "n_cases": null
-    },
-    {
-      "model": "MiMo-V2.6-Pro",
-      "score": 8.453723975273732,
-      "numeric": [
-        "2",
-        "6"
-      ],
-      "text_key": "mimovpro",
-      "raw": 1626.2979180218986,
+      "raw": 1631.531742283012,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Qwen3.8-Flash-Next",
-      "score": 8.449017474940732,
+      "score": 8.454148265598585,
       "numeric": [
         "3",
         "8"
       ],
       "text_key": "qwenflashnext",
-      "raw": 1625.9213979952585,
+      "raw": 1626.3318612478868,
+      "raw_unit": "Elo",
+      "n_cases": null
+    },
+    {
+      "model": "MiMo-V2.6-Pro",
+      "score": 8.450519432704716,
+      "numeric": [
+        "2",
+        "6"
+      ],
+      "text_key": "mimovpro",
+      "raw": 1626.0415546163774,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Claude Fable 5 (High)",
-      "score": 8.443110414948103,
+      "score": 8.440652999153759,
       "numeric": [
         "5"
       ],
       "text_key": "claudefablehigh",
-      "raw": 1625.4488331958482,
+      "raw": 1625.2522399323007,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "GLM-5.3 (Max)",
-      "score": 8.393890347358631,
+      "score": 8.396137419521637,
       "numeric": [
         "5",
         "3"
       ],
       "text_key": "glmmax",
-      "raw": 1621.5112277886906,
+      "raw": 1621.690993561731,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Grok 4.6 (High)",
-      "score": 8.357510451962252,
+      "score": 8.3562255194803,
       "numeric": [
         "4",
         "6"
       ],
       "text_key": "grokhigh",
-      "raw": 1618.6008361569802,
+      "raw": 1618.4980415584241,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Muse Spark 1.3 (xHigh)",
-      "score": 8.34709288588651,
+      "score": 8.351661613355736,
       "numeric": [
         "1",
         "3"
       ],
       "text_key": "musesparkxhigh",
-      "raw": 1617.7674308709209,
+      "raw": 1618.132929068459,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Ernie 5.5 Flash Preview",
-      "score": 8.331384701318282,
+      "score": 8.33762307931502,
       "numeric": [
         "5",
         "5"
       ],
       "text_key": "ernieflashpreview",
-      "raw": 1616.5107761054626,
+      "raw": 1617.0098463452016,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "GPT-5.6 Sol (xHigh, Codex Harness)",
-      "score": 8.319649677531412,
+      "score": 8.320704744521759,
       "numeric": [
         "5",
         "6"
       ],
       "text_key": "gptsolxhighcodexharness",
-      "raw": 1615.571974202513,
-      "raw_unit": "Elo",
-      "n_cases": null
-    },
-    {
-      "model": "Ergo",
-      "score": 8.307915434035305,
-      "numeric": [],
-      "text_key": "ergo",
-      "raw": 1614.6332347228245,
+      "raw": 1615.6563795617408,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "GLM-5.3-Flash",
-      "score": 8.29256019644047,
+      "score": 8.283277539275492,
       "numeric": [
         "5",
         "3"
       ],
       "text_key": "glmflash",
-      "raw": 1613.4048157152374,
+      "raw": 1612.6622031420393,
+      "raw_unit": "Elo",
+      "n_cases": null
+    },
+    {
+      "model": "Ergo",
+      "score": 8.281835724898084,
+      "numeric": [],
+      "text_key": "ergo",
+      "raw": 1612.5468579918468,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "GLM-5.2 (Max)",
-      "score": 8.223030261565981,
+      "score": 8.224253489727047,
       "numeric": [
         "5",
         "2"
       ],
       "text_key": "glmmax",
-      "raw": 1607.8424209252785,
+      "raw": 1607.9402791781638,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "U2 Flash",
-      "score": 8.193959374722699,
+      "score": 8.1972773452461,
       "numeric": [
         "2"
       ],
       "text_key": "uflash",
-      "raw": 1605.5167499778158,
+      "raw": 1605.7821876196879,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Claude Haiku 5.5 (High)",
-      "score": 8.063337623665314,
+      "score": 8.060280256494973,
       "numeric": [
         "5",
         "5"
       ],
       "text_key": "claudehaikuhigh",
-      "raw": 1595.067009893225,
+      "raw": 1594.822420519598,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Qwen3.8-27B",
-      "score": 8.009516275962753,
+      "score": 8.006341524284238,
       "numeric": [
         "3",
         "8",
         "27"
       ],
       "text_key": "qwenb",
-      "raw": 1590.7613020770202,
+      "raw": 1590.507321942739,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Gemini 3.7 Flash (High)",
-      "score": 7.989766796171222,
+      "score": 7.992402117936564,
       "numeric": [
         "3",
         "7"
       ],
       "text_key": "geminiflashhigh",
-      "raw": 1589.1813436936977,
+      "raw": 1589.392169434925,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Gemini 3.8 Flash (High)",
-      "score": 7.934573393184872,
+      "score": 7.93118045926135,
       "numeric": [
         "3",
         "8"
       ],
       "text_key": "geminiflashhigh",
-      "raw": 1584.7658714547897,
+      "raw": 1584.494436740908,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "DeepSeek-V4-Flash (High)",
-      "score": 7.905644439770572,
+      "score": 7.905419116444352,
       "numeric": [
         "4"
       ],
       "text_key": "deepseekvflashhigh",
-      "raw": 1582.4515551816457,
-      "raw_unit": "Elo",
-      "n_cases": null
-    },
-    {
-      "model": "MiniMax-M3.1-Flash",
-      "score": 7.900328708573574,
-      "numeric": [
-        "3",
-        "1"
-      ],
-      "text_key": "minimaxmflash",
-      "raw": 1582.0262966858859,
+      "raw": 1582.4335293155482,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "DeepSeek-V4-Pro (High, 20260813)",
-      "score": 7.895590982533562,
+      "score": 7.897215358267732,
       "numeric": [
         "4",
         "2026",
@@ -638,267 +641,290 @@
         "13"
       ],
       "text_key": "deepseekvprohigh",
-      "raw": 1581.647278602685,
+      "raw": 1581.7772286614186,
+      "raw_unit": "Elo",
+      "n_cases": null
+    },
+    {
+      "model": "MiniMax-M3.1-Flash",
+      "score": 7.896085634797833,
+      "numeric": [
+        "3",
+        "1"
+      ],
+      "text_key": "minimaxmflash",
+      "raw": 1581.6868507838267,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Muse Ember (Max)",
-      "score": 7.893022865556986,
+      "score": 7.893844137522027,
       "numeric": [],
       "text_key": "museembermax",
-      "raw": 1581.441829244559,
+      "raw": 1581.5075310017621,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "GPT-6 Luna (Max)",
-      "score": 7.861509896356842,
+      "score": 7.873137996317354,
       "numeric": [
         "6"
       ],
       "text_key": "gptlunamax",
-      "raw": 1578.9207917085473,
+      "raw": 1579.8510397053883,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Step 5 Preview (High)",
-      "score": 7.838111426357111,
+      "score": 7.860557666937362,
       "numeric": [
         "5"
       ],
       "text_key": "steppreviewhigh",
-      "raw": 1577.0489141085689,
+      "raw": 1578.844613354989,
+      "raw_unit": "Elo",
+      "n_cases": null
+    },
+    {
+      "model": "Hy4 Flash",
+      "score": 7.845490603056163,
+      "numeric": [
+        "4"
+      ],
+      "text_key": "hyflash",
+      "raw": 1577.639248244493,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Mistral Large 4",
-      "score": 7.751633032259154,
+      "score": 7.7694255238923295,
       "numeric": [
         "4"
       ],
       "text_key": "mistrallarge",
-      "raw": 1570.1306425807322,
+      "raw": 1571.5540419113863,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Qwen4-35B-A3B",
-      "score": 7.684653928855695,
+      "score": 7.684500493692628,
       "numeric": [
         "4",
         "35",
         "3"
       ],
       "text_key": "qwenbab",
-      "raw": 1564.7723143084556,
+      "raw": 1564.7600394954102,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Inkling 2 Mini",
-      "score": 7.647083803263964,
+      "score": 7.623105941090381,
       "numeric": [
         "2"
       ],
       "text_key": "inklingmini",
-      "raw": 1561.7667042611172,
+      "raw": 1559.8484752872305,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Claude Opus 4.7 (High)",
-      "score": 7.597080648304652,
+      "score": 7.594459985784715,
       "numeric": [
         "4",
         "7"
       ],
       "text_key": "claudeopushigh",
-      "raw": 1557.7664518643721,
+      "raw": 1557.5567988627772,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Claude Opus 4.8 (High)",
-      "score": 7.57446039394344,
+      "score": 7.573905213758411,
       "numeric": [
         "4",
         "8"
       ],
       "text_key": "claudeopushigh",
-      "raw": 1555.9568315154752,
+      "raw": 1555.9124171006729,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Claude Opus 4.7",
-      "score": 7.570084375333712,
+      "score": 7.570844135184052,
       "numeric": [
         "4",
         "7"
       ],
       "text_key": "claudeopus",
-      "raw": 1555.606750026697,
+      "raw": 1555.6675308147242,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Grok 4.5",
-      "score": 7.536590502479257,
+      "score": 7.5368114171226805,
       "numeric": [
         "4",
         "5"
       ],
       "text_key": "grok",
-      "raw": 1552.9272401983405,
+      "raw": 1552.9449133698145,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Claude Opus 4.6 (High)",
-      "score": 7.458365186618959,
+      "score": 7.454112890238974,
       "numeric": [
         "4",
         "6"
       ],
       "text_key": "claudeopushigh",
-      "raw": 1546.6692149295168,
+      "raw": 1546.329031219118,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Muse Spark 1.1",
-      "score": 7.393032416046114,
+      "score": 7.389008571809523,
       "numeric": [
         "1",
         "1"
       ],
       "text_key": "musespark",
-      "raw": 1541.4425932836891,
+      "raw": 1541.1206857447619,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Claude Sonnet 5 (High)",
-      "score": 7.378807679135704,
+      "score": 7.379607273998735,
       "numeric": [
         "5"
       ],
       "text_key": "claudesonnethigh",
-      "raw": 1540.3046143308563,
+      "raw": 1540.3685819198988,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Gemini 3.6 Flash (High)",
-      "score": 7.345517813587881,
+      "score": 7.346865721956139,
       "numeric": [
         "3",
         "6"
       ],
       "text_key": "geminiflashhigh",
-      "raw": 1537.6414250870305,
-      "raw_unit": "Elo",
-      "n_cases": null
-    },
-    {
-      "model": "Claude Opus 4.6",
-      "score": 7.33526371666616,
-      "numeric": [
-        "4",
-        "6"
-      ],
-      "text_key": "claudeopus",
-      "raw": 1536.8210973332928,
+      "raw": 1537.749257756491,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Claude Opus 4.8",
-      "score": 7.331421595488087,
+      "score": 7.334742788241039,
       "numeric": [
         "4",
         "8"
       ],
       "text_key": "claudeopus",
-      "raw": 1536.513727639047,
+      "raw": 1536.779423059283,
+      "raw_unit": "Elo",
+      "n_cases": null
+    },
+    {
+      "model": "Claude Opus 4.6",
+      "score": 7.333199028751497,
+      "numeric": [
+        "4",
+        "6"
+      ],
+      "text_key": "claudeopus",
+      "raw": 1536.6559223001198,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Muse Spark 1.2 (xHigh)",
-      "score": 7.297165136474143,
+      "score": 7.2969094208488485,
       "numeric": [
         "1",
         "2"
       ],
       "text_key": "musesparkxhigh",
-      "raw": 1533.7732109179315,
+      "raw": 1533.7527536679079,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Muse Spark Open (Max)",
-      "score": 7.179915801917939,
+      "score": 7.172023949367877,
       "numeric": [],
       "text_key": "musesparkopenmax",
-      "raw": 1524.3932641534352,
+      "raw": 1523.7619159494302,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Claude Sonnet 4.6",
-      "score": 7.152060632672703,
+      "score": 7.1509257587068875,
       "numeric": [
         "4",
         "6"
       ],
       "text_key": "claudesonnet",
-      "raw": 1522.1648506138163,
+      "raw": 1522.074060696551,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "GPT-5.6 Terra (xHigh, Codex Harness)",
-      "score": 7.132189162562548,
+      "score": 7.132535355394896,
       "numeric": [
         "5",
         "6"
       ],
       "text_key": "gptterraxhighcodexharness",
-      "raw": 1520.5751330050039,
+      "raw": 1520.6028284315917,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "GPT-5.6 Luna (xHigh, Codex Harness)",
-      "score": 7.119960126304034,
+      "score": 7.12056429476024,
       "numeric": [
         "5",
         "6"
       ],
       "text_key": "gptlunaxhighcodexharness",
-      "raw": 1519.5968101043227,
+      "raw": 1519.6451435808192,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Seed2.1 Pro Preview",
-      "score": 7.094145143358826,
+      "score": 7.093182875454426,
       "numeric": [
         "2",
         "1"
       ],
       "text_key": "seedpropreview",
-      "raw": 1517.5316114687062,
+      "raw": 1517.454630036354,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Qwen3.7-Max (20260517)",
-      "score": 7.078951840863386,
+      "score": 7.0744340426755095,
       "numeric": [
         "3",
         "7",
@@ -907,72 +933,72 @@
         "17"
       ],
       "text_key": "qwenmax",
-      "raw": 1516.3161472690708,
+      "raw": 1515.9547234140407,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "GPT-5.5 (xHigh, Codex Harness)",
-      "score": 7.0310575699541324,
+      "score": 7.029303547597974,
       "numeric": [
         "5",
         "5"
       ],
       "text_key": "gptxhighcodexharness",
-      "raw": 1512.4846055963305,
+      "raw": 1512.3442838078379,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Kimi K2.6",
-      "score": 6.985849907535599,
+      "score": 6.9875770228001866,
       "numeric": [
         "2",
         "6"
       ],
       "text_key": "kimik",
-      "raw": 1508.8679926028478,
+      "raw": 1509.006161824015,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "GLM-5.1",
-      "score": 6.981638407184701,
+      "score": 6.981837133591137,
       "numeric": [
         "5",
         "1"
       ],
       "text_key": "glm",
-      "raw": 1508.531072574776,
+      "raw": 1508.546970687291,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Hy3",
-      "score": 6.960745915296056,
+      "score": 6.9605871045795995,
       "numeric": [
         "3"
       ],
       "text_key": "hy",
-      "raw": 1506.8596732236845,
+      "raw": 1506.846968366368,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Gemini 3.5 Flash (High)",
-      "score": 6.873877420049204,
+      "score": 6.8744811980517175,
       "numeric": [
         "3",
         "5"
       ],
       "text_key": "geminiflashhigh",
-      "raw": 1499.9101936039362,
+      "raw": 1499.9584958441374,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Claude Opus 4.5 (High, 32K, 20251101)",
-      "score": 6.795258520240722,
+      "score": 6.795685347052305,
       "numeric": [
         "4",
         "5",
@@ -982,96 +1008,96 @@
         "01"
       ],
       "text_key": "claudeopushighk",
-      "raw": 1493.6206816192578,
+      "raw": 1493.6548277641843,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Gemini 3.5 Flash (Medium)",
-      "score": 6.758851975313411,
+      "score": 6.757780889270009,
       "numeric": [
         "3",
         "5"
       ],
       "text_key": "geminiflashmedium",
-      "raw": 1490.7081580250729,
+      "raw": 1490.6224711416007,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "GPT-5.5 (High, Codex Harness)",
-      "score": 6.71872538025423,
+      "score": 6.720655391180338,
       "numeric": [
         "5",
         "5"
       ],
       "text_key": "gpthighcodexharness",
-      "raw": 1487.4980304203384,
+      "raw": 1487.652431294427,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Spark-X2.6",
-      "score": 6.713772181388464,
+      "score": 6.7143426650403715,
       "numeric": [
         "2",
         "6"
       ],
       "text_key": "sparkx",
-      "raw": 1487.101774511077,
+      "raw": 1487.1474132032297,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "MiniMax-M3",
-      "score": 6.678101121451925,
+      "score": 6.679695211503546,
       "numeric": [
         "3"
       ],
       "text_key": "minimaxm",
-      "raw": 1484.248089716154,
+      "raw": 1484.3756169202836,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Qwen3.6-Max-Preview",
-      "score": 6.649880864611663,
+      "score": 6.645255384993623,
       "numeric": [
         "3",
         "6"
       ],
       "text_key": "qwenmaxpreview",
-      "raw": 1481.990469168933,
+      "raw": 1481.62043079949,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "MiMo-V2.5-Pro",
-      "score": 6.61981095562692,
+      "score": 6.619754385701674,
       "numeric": [
         "2",
         "5"
       ],
       "text_key": "mimovpro",
-      "raw": 1479.5848764501536,
+      "raw": 1479.580350856134,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Kimi K2.7 Code",
-      "score": 6.561215127451774,
+      "score": 6.555901599542525,
       "numeric": [
         "2",
         "7"
       ],
       "text_key": "kimikcode",
-      "raw": 1474.897210196142,
+      "raw": 1474.472127963402,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Claude Opus 4.5 (20251101)",
-      "score": 6.487301713931322,
+      "score": 6.488368007855318,
       "numeric": [
         "4",
         "5",
@@ -1080,129 +1106,129 @@
         "01"
       ],
       "text_key": "claudeopus",
-      "raw": 1468.9841371145058,
+      "raw": 1469.0694406284254,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "DeepSeek-V4-Pro Preview (High)",
-      "score": 6.422612759522352,
+      "score": 6.4225672124113125,
       "numeric": [
         "4"
       ],
       "text_key": "deepseekvpropreviewhigh",
-      "raw": 1463.8090207617881,
+      "raw": 1463.805376992905,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Qwen3.6-Plus",
-      "score": 6.402622487610959,
+      "score": 6.404179685503541,
       "numeric": [
         "3",
         "6"
       ],
       "text_key": "qwenplus",
-      "raw": 1462.2097990088766,
+      "raw": 1462.3343748402833,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "GPT-5.4 (High, Codex Harness)",
-      "score": 6.397066907816011,
+      "score": 6.3952110652107,
       "numeric": [
         "5",
         "4"
       ],
       "text_key": "gpthighcodexharness",
-      "raw": 1461.765352625281,
+      "raw": 1461.616885216856,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "GPT-5.5 (Codex Harness)",
-      "score": 6.322105437828204,
+      "score": 6.324221452954823,
       "numeric": [
         "5",
         "5"
       ],
       "text_key": "gptcodexharness",
-      "raw": 1455.7684350262564,
+      "raw": 1455.9377162363858,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "DeepSeek-V4-Pro",
-      "score": 6.23565118040743,
+      "score": 6.234519881592274,
       "numeric": [
         "4"
       ],
       "text_key": "deepseekvpro",
-      "raw": 1448.8520944325944,
+      "raw": 1448.761590527382,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Gemini 3.1 Pro Preview",
-      "score": 6.211974036118033,
+      "score": 6.209573551297382,
       "numeric": [
         "3",
         "1"
       ],
       "text_key": "geminipropreview",
-      "raw": 1446.9579228894427,
+      "raw": 1446.7658841037905,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "GPT-5.4 (Medium, Codex Harness)",
-      "score": 6.151479449747135,
+      "score": 6.150018783242009,
       "numeric": [
         "5",
         "4"
       ],
       "text_key": "gptmediumcodexharness",
-      "raw": 1442.1183559797707,
+      "raw": 1442.0015026593608,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Gemini 3 Pro",
-      "score": 6.142429252578517,
+      "score": 6.142317401333037,
       "numeric": [
         "3"
       ],
       "text_key": "geminipro",
-      "raw": 1441.3943402062814,
+      "raw": 1441.385392106643,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Gemini 3 Flash",
-      "score": 6.131110834207192,
+      "score": 6.130896183852233,
       "numeric": [
         "3"
       ],
       "text_key": "geminiflash",
-      "raw": 1440.4888667365753,
+      "raw": 1440.4716947081786,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "MiMo-V2.5",
-      "score": 6.101857409787266,
+      "score": 6.105025115924059,
       "numeric": [
         "2",
         "5"
       ],
       "text_key": "mimov",
-      "raw": 1438.1485927829813,
+      "raw": 1438.4020092739247,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Beam 1.0 501B A23B",
-      "score": 6.100246992544678,
+      "score": 6.099107352216231,
       "numeric": [
         "1",
         "0",
@@ -1210,147 +1236,147 @@
         "23"
       ],
       "text_key": "beambab",
-      "raw": 1438.0197594035742,
+      "raw": 1437.9285881772985,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Kimi K2.5 (Thinking)",
-      "score": 6.082123112032408,
+      "score": 6.079344528797879,
       "numeric": [
         "2",
         "5"
       ],
       "text_key": "kimikthinking",
-      "raw": 1436.5698489625927,
+      "raw": 1436.3475623038303,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "GLM-4.7",
-      "score": 6.07354092008872,
+      "score": 6.071356884562511,
       "numeric": [
         "4",
         "7"
       ],
       "text_key": "glm",
-      "raw": 1435.8832736070976,
+      "raw": 1435.7085507650008,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "GLM-5",
-      "score": 6.065676743952448,
+      "score": 6.065431505379243,
       "numeric": [
         "5"
       ],
       "text_key": "glm",
-      "raw": 1435.254139516196,
-      "raw_unit": "Elo",
-      "n_cases": null
-    },
-    {
-      "model": "MiMo-V2-Pro",
-      "score": 6.057930217421267,
-      "numeric": [
-        "2"
-      ],
-      "text_key": "mimovpro",
-      "raw": 1434.6344173937014,
+      "raw": 1435.2345204303394,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Gemini 3.5 Flash-Lite",
-      "score": 6.045445646136346,
+      "score": 6.059163937013134,
       "numeric": [
         "3",
         "5"
       ],
       "text_key": "geminiflashlite",
-      "raw": 1433.6356516909077,
+      "raw": 1434.7331149610507,
+      "raw_unit": "Elo",
+      "n_cases": null
+    },
+    {
+      "model": "MiMo-V2-Pro",
+      "score": 6.0586837998717264,
+      "numeric": [
+        "2"
+      ],
+      "text_key": "mimovpro",
+      "raw": 1434.6947039897382,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "DeepSeek-V4-Flash Preview (High)",
-      "score": 6.014622596602052,
+      "score": 6.013154619731026,
       "numeric": [
         "4"
       ],
       "text_key": "deepseekvflashpreviewhigh",
-      "raw": 1431.1698077281642,
+      "raw": 1431.052369578482,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "GPT-5.2",
-      "score": 5.865034140332654,
+      "score": 5.865024547682043,
       "numeric": [
         "5",
         "2"
       ],
       "text_key": "gpt",
-      "raw": 1419.2027312266123,
+      "raw": 1419.2019638145634,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "GPT-5 (Medium)",
-      "score": 5.845610960890937,
+      "score": 5.845318504486144,
       "numeric": [
         "5"
       ],
       "text_key": "gptmedium",
-      "raw": 1417.648876871275,
+      "raw": 1417.6254803588915,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Inkling",
-      "score": 5.804685350124834,
+      "score": 5.803841367266935,
       "numeric": [],
       "text_key": "inkling",
-      "raw": 1414.3748280099867,
+      "raw": 1414.3073093813548,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Inkling-Small",
-      "score": 5.720901279779546,
+      "score": 5.719034428093803,
       "numeric": [],
       "text_key": "inklingsmall",
-      "raw": 1407.6721023823636,
+      "raw": 1407.5227542475043,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "GPT-5.3-Codex (Codex Harness)",
-      "score": 5.705032282093347,
+      "score": 5.703804674339392,
       "numeric": [
         "5",
         "3"
       ],
       "text_key": "gptcodexcodexharness",
-      "raw": 1406.4025825674678,
+      "raw": 1406.3043739471514,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Kimi K2.5 (Instant)",
-      "score": 5.69289104864446,
+      "score": 5.691896792534758,
       "numeric": [
         "2",
         "5"
       ],
       "text_key": "kimikinstant",
-      "raw": 1405.4312838915569,
+      "raw": 1405.3517434027806,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4)",
-      "score": 5.685153606256975,
+      "score": 5.677036842773098,
       "numeric": [
         "3",
         "5",
@@ -1359,13 +1385,13 @@
         "4"
       ],
       "text_key": "nvidianemotronsupervlbabnvfp",
-      "raw": 1404.812288500558,
+      "raw": 1404.1629474218478,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Qwen3.5-397B-A17B",
-      "score": 5.627178172458099,
+      "score": 5.628612137654178,
       "numeric": [
         "3",
         "5",
@@ -1373,61 +1399,61 @@
         "17"
       ],
       "text_key": "qwenbab",
-      "raw": 1400.174253796648,
+      "raw": 1400.2889710123343,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "GPT-5.4",
-      "score": 5.612741420109777,
+      "score": 5.61177537807838,
       "numeric": [
         "5",
         "4"
       ],
       "text_key": "gpt",
-      "raw": 1399.019313608782,
+      "raw": 1398.9420302462704,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "MiniMax-M2.7",
-      "score": 5.603898798833228,
+      "score": 5.604728247717264,
       "numeric": [
         "2",
         "7"
       ],
       "text_key": "minimaxm",
-      "raw": 1398.3119039066582,
+      "raw": 1398.3782598173811,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "GPT-5.4 mini (High)",
-      "score": 5.602097016160724,
+      "score": 5.601789464494697,
       "numeric": [
         "5",
         "4"
       ],
       "text_key": "gptminihigh",
-      "raw": 1398.167761292858,
+      "raw": 1398.1431571595758,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "GPT-5.1 (Medium)",
-      "score": 5.5925358678788655,
+      "score": 5.5923607049226405,
       "numeric": [
         "5",
         "1"
       ],
       "text_key": "gptmedium",
-      "raw": 1397.4028694303092,
+      "raw": 1397.3888563938112,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Claude Sonnet 4.5 (High, 32K, 20250929)",
-      "score": 5.547476886201562,
+      "score": 5.546877984450024,
       "numeric": [
         "4",
         "5",
@@ -1437,13 +1463,13 @@
         "29"
       ],
       "text_key": "claudesonnethighk",
-      "raw": 1393.798150896125,
+      "raw": 1393.7502387560019,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Claude Opus 4.1 (20250805)",
-      "score": 5.51403826873875,
+      "score": 5.511571269351469,
       "numeric": [
         "4",
         "1",
@@ -1452,36 +1478,25 @@
         "05"
       ],
       "text_key": "claudeopus",
-      "raw": 1391.1230614991,
+      "raw": 1390.9257015481176,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "MiniMax-M2.5",
-      "score": 5.450389409098609,
+      "score": 5.450115828789015,
       "numeric": [
         "2",
         "5"
       ],
       "text_key": "minimaxm",
-      "raw": 1386.0311527278886,
-      "raw_unit": "Elo",
-      "n_cases": null
-    },
-    {
-      "model": "Gemini 3 Flash (Minimal)",
-      "score": 5.4358383390944365,
-      "numeric": [
-        "3"
-      ],
-      "text_key": "geminiflashminimal",
-      "raw": 1384.867067127555,
+      "raw": 1386.0092663031212,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Claude Sonnet 4.5 (20250929)",
-      "score": 5.435632896004771,
+      "score": 5.435059030684664,
       "numeric": [
         "4",
         "5",
@@ -1490,73 +1505,84 @@
         "29"
       ],
       "text_key": "claudesonnet",
-      "raw": 1384.8506316803816,
+      "raw": 1384.8047224547731,
+      "raw_unit": "Elo",
+      "n_cases": null
+    },
+    {
+      "model": "Gemini 3 Flash (Minimal)",
+      "score": 5.434914473477025,
+      "numeric": [
+        "3"
+      ],
+      "text_key": "geminiflashminimal",
+      "raw": 1384.793157878162,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "MiniMax-M2.1 Preview",
-      "score": 5.42733619036839,
+      "score": 5.427303541264888,
       "numeric": [
         "2",
         "1"
       ],
       "text_key": "minimaxmpreview",
-      "raw": 1384.1868952294712,
+      "raw": 1384.184283301191,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Grok 4.20 Beta (Reasoning, 0309)",
-      "score": 5.333351355597671,
+      "score": 5.333172017101666,
       "numeric": [
         "4",
         "20",
         "0309"
       ],
       "text_key": "grokbetareasoning",
-      "raw": 1376.6681084478137,
+      "raw": 1376.6537613681332,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Gemma 4 31B",
-      "score": 5.265112208429979,
+      "score": 5.264157343871486,
       "numeric": [
         "4",
         "31"
       ],
       "text_key": "gemmab",
-      "raw": 1371.2089766743984,
+      "raw": 1371.1325875097189,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Solar Pro 4",
-      "score": 5.237750846539615,
+      "score": 5.242548393518282,
       "numeric": [
         "4"
       ],
       "text_key": "solarpro",
-      "raw": 1369.0200677231692,
+      "raw": 1369.4038714814626,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "DeepSeek-V3.2 (Thinking)",
-      "score": 5.156301264874083,
+      "score": 5.15753614567814,
       "numeric": [
         "3",
         "2"
       ],
       "text_key": "deepseekvthinking",
-      "raw": 1362.5041011899266,
+      "raw": 1362.6028916542512,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Qwen3.5-122B-A10B",
-      "score": 5.132654313764266,
+      "score": 5.129659433594713,
       "numeric": [
         "3",
         "5",
@@ -1564,141 +1590,141 @@
         "10"
       ],
       "text_key": "qwenbab",
-      "raw": 1360.6123451011413,
+      "raw": 1360.372754687577,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Hy3 preview",
-      "score": 5.111902494097964,
+      "score": 5.118163246953751,
       "numeric": [
         "3"
       ],
       "text_key": "hypreview",
-      "raw": 1358.9521995278371,
+      "raw": 1359.4530597563,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Gemma 4 26B A4B",
-      "score": 5.099318263405514,
+      "score": 5.099713402702171,
       "numeric": [
         "4",
         "26",
         "4"
       ],
       "text_key": "gemmabab",
-      "raw": 1357.945461072441,
+      "raw": 1357.9770722161736,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Qwen3.5-27B",
-      "score": 5.095194938527814,
+      "score": 5.095876251125216,
       "numeric": [
         "3",
         "5",
         "27"
       ],
       "text_key": "qwenb",
-      "raw": 1357.6155950822251,
+      "raw": 1357.6701000900173,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Grok 4.3",
-      "score": 5.094447814936882,
+      "score": 5.094737293397099,
       "numeric": [
         "4",
         "3"
       ],
       "text_key": "grok",
-      "raw": 1357.5558251949506,
+      "raw": 1357.578983471768,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Muse Glimmer",
-      "score": 5.034456481499976,
+      "score": 5.033676950609296,
       "numeric": [],
       "text_key": "museglimmer",
-      "raw": 1352.756518519998,
+      "raw": 1352.6941560487437,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Laguna M.1",
-      "score": 5.004500864202706,
+      "score": 5.007973937722059,
       "numeric": [
         "1"
       ],
       "text_key": "lagunam",
-      "raw": 1350.3600691362165,
+      "raw": 1350.6379150177647,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "GPT-5.1",
-      "score": 4.90606324613928,
+      "score": 4.906021908015629,
       "numeric": [
         "5",
         "1"
       ],
       "text_key": "gpt",
-      "raw": 1342.4850596911424,
+      "raw": 1342.4817526412503,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "GLM-4.6",
-      "score": 4.902012589560866,
+      "score": 4.900009829990938,
       "numeric": [
         "4",
         "6"
       ],
       "text_key": "glm",
-      "raw": 1342.1610071648693,
+      "raw": 1342.000786399275,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "GPT-5.2-Codex",
-      "score": 4.865596138181792,
+      "score": 4.867107717183549,
       "numeric": [
         "5",
         "2"
       ],
       "text_key": "gptcodex",
-      "raw": 1339.2476910545433,
+      "raw": 1339.368617374684,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "GPT-5.1-Codex",
-      "score": 4.853618153790239,
+      "score": 4.855970593746343,
       "numeric": [
         "5",
         "1"
       ],
       "text_key": "gptcodex",
-      "raw": 1338.2894523032192,
+      "raw": 1338.4776474997075,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "MiMo-V2-Flash (Non-Thinking)",
-      "score": 4.7720068836466085,
+      "score": 4.772488894511053,
       "numeric": [
         "2"
       ],
       "text_key": "mimovflashnonthinking",
-      "raw": 1331.7605506917287,
+      "raw": 1331.7991115608843,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Claude Haiku 4.5 (20251001)",
-      "score": 4.7510224537849215,
+      "score": 4.752958993231621,
       "numeric": [
         "4",
         "5",
@@ -1707,129 +1733,129 @@
         "01"
       ],
       "text_key": "claudehaiku",
-      "raw": 1330.0817963027937,
+      "raw": 1330.2367194585297,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "DeepSeek-V3.2",
-      "score": 4.695680040124268,
+      "score": 4.695338864072383,
       "numeric": [
         "3",
         "2"
       ],
       "text_key": "deepseekv",
-      "raw": 1325.6544032099414,
+      "raw": 1325.6271091257906,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Kimi K2 Thinking Turbo",
-      "score": 4.650034272446069,
+      "score": 4.648818031444534,
       "numeric": [
         "2"
       ],
       "text_key": "kimikthinkingturbo",
-      "raw": 1322.0027417956856,
+      "raw": 1321.9054425155628,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Laguna XS.2",
-      "score": 4.413031602188059,
+      "score": 4.41434201949969,
       "numeric": [
         "2"
       ],
       "text_key": "lagunaxs",
-      "raw": 1303.0425281750447,
+      "raw": 1303.1473615599753,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "MiniMax-M2",
-      "score": 4.36096888320472,
+      "score": 4.363390911784606,
       "numeric": [
         "2"
       ],
       "text_key": "minimaxm",
-      "raw": 1298.8775106563776,
+      "raw": 1299.0712729427685,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "MiMo-V2-Flash (Thinking)",
-      "score": 4.262554267995705,
+      "score": 4.262144168656027,
       "numeric": [
         "2"
       ],
       "text_key": "mimovflashthinking",
-      "raw": 1291.0043414396564,
+      "raw": 1290.9715334924822,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Qwen3-Coder-480B-A35B-Instruct",
-      "score": 4.059623336003867,
+      "score": 4.05854599223971,
       "numeric": [
         "3",
         "480",
         "35"
       ],
       "text_key": "qwencoderbabinstruct",
-      "raw": 1274.7698668803093,
+      "raw": 1274.6836793791767,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "DeepSeek-V3.2-Exp",
-      "score": 4.023100683917991,
+      "score": 4.0228799204691255,
       "numeric": [
         "3",
         "2"
       ],
       "text_key": "deepseekvexp",
-      "raw": 1271.8480547134393,
+      "raw": 1271.83039363753,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Mistral Medium 3.5",
-      "score": 3.9139148725590105,
+      "score": 3.9135050440029118,
       "numeric": [
         "3",
         "5"
       ],
       "text_key": "mistralmedium",
-      "raw": 1263.1131898047208,
+      "raw": 1263.080403520233,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "KAT-Coder-Pro V1",
-      "score": 3.8369507751776464,
+      "score": 3.8370140324984248,
       "numeric": [
         "1"
       ],
       "text_key": "katcoderprov",
-      "raw": 1256.9560620142117,
+      "raw": 1256.961122599874,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Gemini 3.1 Flash-Lite Preview",
-      "score": 3.825501073570118,
+      "score": 3.8261576794316854,
       "numeric": [
         "3",
         "1"
       ],
       "text_key": "geminiflashlitepreview",
-      "raw": 1256.0400858856094,
+      "raw": 1256.0926143545348,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Qwen3.5-35B-A3B",
-      "score": 3.7895691863510823,
+      "score": 3.7903624607727866,
       "numeric": [
         "3",
         "5",
@@ -1837,155 +1863,155 @@
         "3"
       ],
       "text_key": "qwenbab",
-      "raw": 1253.1655349080866,
+      "raw": 1253.228996861823,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "GPT-5.1-Codex-Mini",
-      "score": 3.674727939194537,
+      "score": 3.6746334026756418,
       "numeric": [
         "5",
         "1"
       ],
       "text_key": "gptcodexmini",
-      "raw": 1243.978235135563,
+      "raw": 1243.9706722140513,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Qwen3.5-Flash",
-      "score": 3.655778616283962,
+      "score": 3.6577887879989306,
       "numeric": [
         "3",
         "5"
       ],
       "text_key": "qwenflash",
-      "raw": 1242.462289302717,
+      "raw": 1242.6231030399144,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Grok 4.1 Fast (Reasoning)",
-      "score": 3.6463854045641653,
+      "score": 3.6459955436534583,
       "numeric": [
         "4",
         "1"
       ],
       "text_key": "grokfastreasoning",
-      "raw": 1241.7108323651332,
+      "raw": 1241.6796434922767,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Trinity Large Thinking",
-      "score": 3.596676242582541,
+      "score": 3.59648234854302,
       "numeric": [],
       "text_key": "trinitylargethinking",
-      "raw": 1237.7340994066033,
+      "raw": 1237.7185878834416,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Mistral Large 3",
-      "score": 3.5383963299490544,
+      "score": 3.5487484704700476,
       "numeric": [
         "3"
       ],
       "text_key": "mistrallarge",
-      "raw": 1233.0717063959244,
+      "raw": 1233.8998776376038,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Gemini 2.5 Pro",
-      "score": 3.4631696735199142,
+      "score": 3.4622715843168352,
       "numeric": [
         "2",
         "5"
       ],
       "text_key": "geminipro",
-      "raw": 1227.0535738815931,
+      "raw": 1226.9817267453468,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Grok 4.1 (Thinking)",
-      "score": 3.3263102764720824,
+      "score": 3.3262283082050406,
       "numeric": [
         "4",
         "1"
       ],
       "text_key": "grokthinking",
-      "raw": 1216.1048221177666,
+      "raw": 1216.0982646564032,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Devstral 2",
-      "score": 3.070007571474318,
+      "score": 3.0697486968308425,
       "numeric": [
         "2"
       ],
       "text_key": "devstral",
-      "raw": 1195.6006057179454,
+      "raw": 1195.5798957464674,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Granite 4.1 8B",
-      "score": 3.045339793627477,
+      "score": 3.0413086611583906,
       "numeric": [
         "4",
         "1",
         "8"
       ],
       "text_key": "graniteb",
-      "raw": 1193.6271834901981,
+      "raw": 1193.3046928926713,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Mercury 2",
-      "score": 2.749603166792562,
+      "score": 2.749425553142555,
       "numeric": [
         "2"
       ],
       "text_key": "mercury",
-      "raw": 1169.968253343405,
+      "raw": 1169.9540442514044,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Grok Code Fast 1",
-      "score": 2.6993042001022474,
+      "score": 2.6995573783491067,
       "numeric": [
         "1"
       ],
       "text_key": "grokcodefast",
-      "raw": 1165.9443360081798,
+      "raw": 1165.9645902679285,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Grok 4 Fast (Reasoning)",
-      "score": 2.6121370112910967,
+      "score": 2.611958446061206,
       "numeric": [
         "4"
       ],
       "text_key": "grokfastreasoning",
-      "raw": 1158.9709609032877,
+      "raw": 1158.9566756848965,
       "raw_unit": "Elo",
       "n_cases": null
     },
     {
       "model": "Devstral Medium (2507)",
-      "score": 1.5265890613412667,
+      "score": 1.5261619899907002,
       "numeric": [
         "2507"
       ],
       "text_key": "devstralmedium",
-      "raw": 1072.1271249073013,
+      "raw": 1072.092959199256,
       "raw_unit": "Elo",
       "n_cases": null
     }

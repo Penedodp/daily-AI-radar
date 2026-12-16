@@ -1,24 +1,24 @@
 # Daily AI Radar — 2026-12-16
 
-> Generado 16/12/2026 03:46 WET · **754 modelos únicos** · **1347 rutas/precios** · **4 proveedores de precios** · **2 benchmarks activos** · **292 endpoints de 35 modelos OpenRouter monitorizados** · **81 modelos con benchmark**.
+> Generado 16/12/2026 18:57 WET · **755 modelos únicos** · **1353 rutas/precios** · **4 proveedores de precios** · **2 benchmarks activos** · **296 endpoints de 35 modelos OpenRouter monitorizados** · **82 modelos con benchmark**.
 
 _Coste estimado a partir de un perfil de tokens fijo (ver sección de Coding: 30K entrada + 6K salida). Es una estimación, no el coste real de tu carga de trabajo._
 
-_Cobertura de benchmark: 81 modelos con benchmark propio, 307 endpoints heredan ese score de su modelo, 0 endpoints benchmarkeados de forma específica (0 es lo esperado hoy — ver Metodología)._
+_Cobertura de benchmark: 82 modelos con benchmark propio, 317 endpoints heredan ese score de su modelo, 0 endpoints benchmarkeados de forma específica (0 es lo esperado hoy — ver Metodología)._
 
-_118 ruta(s) con precio `unknown` (0/0 sin señal explícita de gratis) — no entran en ningún ranking por coste._
+_117 ruta(s) con precio `unknown` (0/0 sin señal explícita de gratis) — no entran en ningún ranking por coste._
 
 ## 📡 Fuentes
 
 | Fuente | Estado | Registros |
 |---|---|---:|
 | openrouter | `ok` | 434 |
-| cheaperinference | `ok` | 391 |
+| cheaperinference | `ok` | 392 |
 | together | `ok` | 191 |
-| novita | `ok` | 46 |
+| novita | `ok` | 47 |
 | aider_polyglot | `ok` | 68 |
-| lmarena_webdev | `ok` | 168 |
-| openrouter_routes | `ok` | 292 |
+| lmarena_webdev | `ok` | 170 |
+| openrouter_routes | `ok` | 296 |
 
 ## 🆓 Mejor opción gratuita puntuada
 
@@ -30,7 +30,7 @@ _118 ruta(s) con precio `unknown` (0/0 sin señal explícita de gratis) — no e
 
 | Uso | Fuente | Modelo | Proveedor/ruta | Coste estimado | $/M input | $/M output | Calidad | Radar Value** |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 💻 Coding | Aider Polyglot Leaderboard | **deepseek-r1-0528** | **CheaperInference** | $0.02371 | $0.4250 | $1.8275 | 7.1/10 | 58.5 |
+| 💻 Coding | Aider Polyglot Leaderboard | **deepseek-r1-0528** | **CheaperInference** | $0.02762 | $0.4950 | $2.1283 | 7.1/10 | 57.0 |
 | 💻 Coding | LMArena WebDev Arena | **inkling-2-small** | **OpenRouter → PrimeIntellect (primeintellect/flex)** | $0.00375 | $0.0750 | $0.2500 | 8.6/10 | 82.9 |
 
 ## 🧠 Mayor puntuación entre modelos de pago (por fuente de benchmark)
@@ -50,61 +50,61 @@ _Próximamente: 🤖 Agentic coding · 🧠 Razonamiento · ⚡ General (sin ben
 
 | Modelo | Más barato | Coste perfil | $/M input | $/M output | Siguiente | Ahorro vs siguiente |
 |---|---|---:|---:|---:|---|---:|
-| **glm-5.2** | **CheaperInference** | $0.00413 | $0.0068 | $0.5881 | OpenRouter ($0.03611) | **88.6%** |
 | **qwen-mt-plus** | **Novita AI** | $0.01352 | $0.2590 | $0.7750 | CheaperInference ($0.08348) | **83.8%** |
-| **kimi-k3** | **CheaperInference** | $0.02916 | $0.1901 | $3.4650 | OpenRouter ($0.11186) | **73.9%** |
 | **qwen2.5-vl-72b-instruct** | **OpenRouter** | $0.03248 | $0.8000 | $1.0000 | Together AI ($0.11614) | **72.0%** |
 | **gpt-oss-safeguard-20b** | **CheaperInference** | $0.00233 | $0.0455 | $0.1300 | OpenRouter ($0.00788) | **70.4%** |
-| **sonar** | **CheaperInference** | $0.01183 | $0.1625 | $0.9900 | OpenRouter ($0.03895) | **69.6%** |
 | **deepseek-v3.1** | **CheaperInference** | $0.00935 | $0.1625 | $0.6175 | Together AI ($0.03068) | **69.5%** |
-| **gpt-5.6-sol-pro** | **CheaperInference** | $0.11139 | $1.7000 | $8.5000 | OpenRouter ($0.36085) | **69.1%** |
-| **gpt-5.6-sol** | **CheaperInference** | $0.13105 | $2.0000 | $10.0000 | OpenRouter ($0.36085) | **63.7%** |
-| **llama-4-maverick** | **CheaperInference** | $0.00654 | $0.1222 | $0.3900 | OpenRouter ($0.01795) | **63.6%** |
-| **ling-3.0-flash-fin** | **CheaperInference** | $0.00141 | $0.0273 | $0.0799 | Novita AI ($0.00388) | **63.6%** |
-| **gpt-oss-120b** | **CheaperInference** | $0.00195 | $0.0297 | $0.1485 | OpenRouter ($0.00530) | **63.3%** |
+| **nemotron-3.5-super-vl** | **CheaperInference** | $0.00276 | $0.0564 | $0.1410 | OpenRouter ($0.00797) | **65.4%** |
+| **gpt-5.6-sol-pro** | **CheaperInference** | $0.12974 | $1.9800 | $9.9000 | OpenRouter ($0.36085) | **64.0%** |
+| **glm-5.2** | **CheaperInference** | $0.01322 | $0.2485 | $0.7810 | OpenRouter ($0.03611) | **63.4%** |
+| **gpt-oss-120b** | **CheaperInference** | $0.00199 | $0.0304 | $0.1520 | OpenRouter ($0.00530) | **62.4%** |
+| **gemma-4-26b-a4b-it** | **CheaperInference** | $0.00182 | $0.0309 | $0.1237 | OpenRouter ($0.00470) | **61.3%** |
+| **gpt-5.6-sol** | **CheaperInference** | $0.14136 | $2.1574 | $10.7869 | OpenRouter ($0.36085) | **60.8%** |
 | **gpt-5.6-terra** | **CheaperInference** | $0.05774 | $0.8000 | $4.8000 | OpenRouter ($0.14434) | **60.0%** |
-| **gemma-4-31b-it** | **CheaperInference** | $0.00373 | $0.0950 | $0.0990 | OpenRouter ($0.00912) | **59.1%** |
+| **gpt-5.6-luna** | **CheaperInference** | $0.00589 | $0.0816 | $0.4894 | OpenRouter ($0.01443) | **59.2%** |
 | **mistral-small-24b-instruct-2501** | **OpenRouter** | $0.00215 | $0.0500 | $0.0800 | Together AI ($0.00522) | **58.9%** |
+| **sonar** | **CheaperInference** | $0.01605 | $0.1625 | $1.6250 | OpenRouter ($0.03895) | **58.8%** |
+| **gpt-6.2-sol-pro** | **CheaperInference** | $0.05806 | $0.8860 | $4.4300 | OpenRouter ($0.13105) | **55.7%** |
 
 ## 🏆 Top 5 de pago por calidad/precio (por fuente)
 
 ### 💻 Coding · Aider Polyglot Leaderboard
-1. **deepseek-r1-0528** vía **CheaperInference** — calidad 7.1/10 · coste/tarea $0.02371 (\$0.4250 in / \$1.8275 out) · Radar Value 58.5
+1. **deepseek-r1-0528** vía **CheaperInference** — calidad 7.1/10 · coste/tarea $0.02762 (\$0.4950 in / \$2.1283 out) · Radar Value 57.0
 2. **kimi-k2** vía **CheaperInference** — calidad 5.9/10 · coste/tarea $0.02008 (\$0.3705 in / \$1.4950 out) · Radar Value 49.8
 3. **deepseek-r1** vía **CheaperInference** — calidad 5.7/10 · coste/tarea $0.04793 (\$0.8876 in / \$3.5503 out) · Radar Value 40.7
 
 ### 💻 Coding · LMArena WebDev Arena
 1. **inkling-2-small** vía **OpenRouter → PrimeIntellect (primeintellect/flex)** — calidad 8.6/10 · coste/tarea $0.00375 (\$0.0750 in / \$0.2500 out) · Radar Value 82.9
-2. **mimo-v2.6-flash** vía **CheaperInference** — calidad 8.6/10 · coste/tarea $0.00457 (\$0.1088 in / \$0.2176 out) · Radar Value 82.3
+2. **mimo-v2.6-flash** vía **CheaperInference** — calidad 8.6/10 · coste/tarea $0.00414 (\$0.0985 in / \$0.1970 out) · Radar Value 82.6
 3. **glm-5.3-flash** vía **OpenRouter → Fireworks (fireworks/spot/flex)** — calidad 8.3/10 · coste/tarea $0.00187 (\$0.0375 in / \$0.1250 out) · Radar Value 81.5
-4. **qwen3.8-flash-next** vía **OpenRouter** — calidad 8.4/10 · coste/tarea $0.00750 (\$0.1500 in / \$0.5000 out) · Radar Value 78.3
-5. **hy4** vía **CheaperInference** — calidad 8.8/10 · coste/tarea $0.01362 (\$0.2837 in / \$0.8508 out) · Radar Value 78.0
+4. **qwen3.8-flash-next** vía **OpenRouter** — calidad 8.5/10 · coste/tarea $0.00750 (\$0.1500 in / \$0.5000 out) · Radar Value 79.3
+5. **hy4-flash** vía **CheaperInference** — calidad 7.8/10 · coste/tarea $0.00187 (\$0.0347 in / \$0.1391 out) · Radar Value 76.6
 
 ## 🔥 Bajadas reales de precio (vs ayer)
 
 - **ling-3.1-flash** vía **OpenRouter** — **-75.0%** (ahora \$0.0750 in / \$0.2250 out)
-- **glm-5.2** vía **CheaperInference** — **-67.0%** (ahora \$0.0068 in / \$0.5881 out)
+- **qwen3.5-35b-a3b** vía **OpenRouter** — **-53.6%** (ahora \$0.0650 in / \$0.7500 out)
 - **inkling-2-small** vía **OpenRouter** — **-50.0%** (ahora \$0.1500 in / \$0.5000 out)
+- **minimax-m3.1-flash** vía **OpenRouter** — **-50.0%** (ahora \$0.0750 in / \$0.3000 out)
 - **deepseek-v4.1-flash-1017** vía **OpenRouter** — **-50.0%** (ahora \$0.0450 in / \$0.2500 out)
+- **minimax-m3.1-flash** vía **OpenRouter → Minimax** — **-50.0%** (ahora \$0.0750 in / \$0.3000 out)
+- **deepseek-v4.1-flash** vía **OpenRouter → Alibaba** — **-50.0%** (ahora \$0.0900 in / \$0.3600 out)
+- **nemotron-3.5-super-vl** vía **CheaperInference** — **-49.7%** (ahora \$0.0564 in / \$0.1410 out)
+- **nemotron-3.5-lightning** vía **CheaperInference** — **-44.0%** (ahora \$0.0213 in / \$0.0532 out)
+- **glm-5.3-flash** vía **OpenRouter → BaseTen (baseten/fp8)** — **-40.8%** (ahora \$0.1155 in / \$0.3850 out)
 - **glm-4.7** vía **OpenRouter** — **-33.3%** (ahora \$0.4000 in / \$1.7500 out)
-- **glm-5.1** vía **OpenRouter** — **-32.9%** (ahora \$0.9394 in / \$2.9524 out)
-- **gemini-2.5-flash-lite** vía **CheaperInference** — **-23.5%** (ahora \$0.0650 in / \$0.2600 out)
-- **gpt-5.1-codex-max** vía **CheaperInference** — **-23.5%** (ahora \$0.8125 in / \$6.5000 out)
-- **gpt-5.6-sol-fast** vía **CheaperInference** — **-23.5%** (ahora \$5.2000 in / \$26.0000 out)
-- **gpt-5.6-terra-fast** vía **CheaperInference** — **-23.5%** (ahora \$2.6000 in / \$15.6000 out)
-- **gpt-6.2-astra-fast** vía **CheaperInference** — **-23.5%** (ahora \$10.4000 in / \$52.0000 out)
-- **grok-4.20-multi-agent** vía **CheaperInference** — **-23.5%** (ahora \$0.8125 in / \$1.6250 out)
+- **glm-5.3-flash** vía **OpenRouter → Doubleword (doubleword/fp4)** — **-33.3%** (ahora \$0.1000 in / \$0.3400 out)
 
 ### Subidas
 
-- **deepseek-v4.1-flash-1214** vía **OpenRouter** — +300.0% (ahora \$0.0340 in / \$0.4000 out)
-- **deepseek-flash** vía **OpenRouter** — +300.0% (ahora \$0.0340 in / \$0.4000 out)
+- **glm-5.2** vía **CheaperInference** — +3537.8% (ahora \$0.2485 in / \$0.7810 out)
+- **kimi-k3** vía **CheaperInference** — +511.0% (ahora \$1.1613 in / \$5.8065 out)
+- **qwen3.8-27b** vía **CheaperInference** — +391.8% (ahora \$0.1704 in / \$1.0224 out)
+- **glm-5.3** vía **CheaperInference** — +303.5% (ahora \$0.2785 in / \$0.8752 out)
+- **kimi-k3.1-pro** vía **CheaperInference** — +301.6% (ahora \$0.8350 in / \$4.1750 out)
 - **solar-mini-4-5** vía **OpenRouter** — +200.0% (ahora \$0.0300 in / \$0.1200 out)
-- **glm-5.3-flash** vía **OpenRouter → Relace (relace/fp4)** — +168.8% (ahora \$0.0700 in / \$0.2500 out)
-- **namazu** vía **CheaperInference** — +100.0% (ahora \$1.2350 in / \$3.9000 out)
-- **glm-5.3-flash** vía **CheaperInference** — +97.8% (ahora \$0.0416 in / \$0.1822 out)
-- **deepseek-v4.1-flash-1214** vía **CheaperInference** — +88.9% (ahora \$0.0337 in / \$0.0990 out)
-- **nemotron-3-ultra-550b-a55b** vía **OpenRouter** — +83.3% (ahora \$0.5000 in / \$2.2000 out)
+- **nemotron-nano-12b-v2-vl** vía **CheaperInference** — +200.0% (ahora \$0.1300 in / \$0.3900 out)
+- **gemma-4-31b-it** vía **CheaperInference** — +199.2% (ahora \$0.0988 in / \$0.2963 out)
 
 ## 🧪 Notas
 
